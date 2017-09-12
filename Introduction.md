@@ -13,7 +13,7 @@ set in a closed room containing five colored blocks on a table along with some c
 This document describes an approach to obtain the shape of the 3d blocks and their point location by
 purging the other points from the environment in a six stage process.
 
-# METHOD
+## METHOD
 
 The 3d scanner mounted on the Baxter robot continuously publishes the point cloud of the scene
 (environment) onto a ROS topic named “/rgb/depth_registered/points” in the pcd format (x y z RGB).
