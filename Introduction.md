@@ -12,3 +12,17 @@ simple blocks-world environment with the help of the point cloud library (PCL). 
 set in a closed room containing five colored blocks on a table along with some chairs and computers.
 This document describes an approach to obtain the shape of the 3d blocks and their point location by
 purging the other points from the environment in a six stage process.
+
+# METHOD
+
+The 3d scanner mounted on the Baxter robot continuously publishes the point cloud of the scene
+(environment) onto a ROS topic named “/rgb/depth_registered/points” in the pcd format (x y z RGB).
+These scene cloud points using the point cloud library undergo a five phase process. In the first phase,
+filtering is done to limit the points to only a certain distance from the camera, thus restricting the view
+to the table along with the blocks. In the second phase, plane segmentation identifies the points of the
+plane from the point cloud and removes them from the scene cloud. While in the third phase we
+identify the points of the blocks by defining the possible hue ranges of the blocks. Towards the fourth
+phase, obtained points are clustered into groups using Euclidean clustering. This step recognizes if
+there are blocks of the same color or not. The last phase determines whether the obtained points
+belong to the shape of the blocks or not by using some mathematical constraints. These phases are
+individually explained in the latter part of the document.
