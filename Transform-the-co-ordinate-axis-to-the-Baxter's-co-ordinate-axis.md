@@ -11,22 +11,22 @@
 
 Terminal window 1: Run openni2
 
- `$ cd ros_ws`
- `$ ./baxter.sh`
+ `$ cd ros_ws` 
+ `$ ./baxter.sh` 
  `$ roslaunch openni2_launch openni2.launch`
 
 Terminal window 2:  Key in some default values to specify the location of camera w.r.t Baxter
 
- `$ cd ros_ws`
- `$ ./baxter.sh`
- `$ rosrun tf static_transform_publisher 1 0 0 .1 0 0 0 /torso /camera_link 50`
+ `$ cd ros_ws` 
+ `$ ./baxter.sh` 
+ `$ rosrun tf static_transform_publisher 1 0 0 .1 0 0 0 /torso /camera_link 50` 
 
 Terminal window 3: Run rviz visualizer
 
- `$ cd ros_ws`
- `$ rosrun rviz rviz`
+ `$ cd ros_ws` 
+ `$ rosrun rviz rviz` 
 
-A GUI window appears as shown in the figure below
+A GUI window appears as shown in the figure below 
 
 ![Rviz GUI Window](https://github.com/mclumd/baxter_pcl/blob/master/images/gui.png)
 
