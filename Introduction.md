@@ -26,3 +26,5 @@ phase, obtained points are clustered into groups using Euclidean clustering. Thi
 there are blocks of the same color or not. The last phase determines whether the obtained points
 belong to the shape of the blocks or not by using some mathematical constraints. These phases are
 individually explained in the latter part of the document.
+
+[INITIAL SETUP](https://github.com/mclumd/baxter_pcl/wiki/Initial-Setup)
