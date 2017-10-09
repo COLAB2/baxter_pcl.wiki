@@ -42,6 +42,14 @@ A GUI window appears as shown in the figure below
 
 ![Transformation Image](https://github.com/mclumd/baxter_pcl/blob/master/images/transform.png)
 
+The yellow line in the figure above represents the distance of the camera from Baxter's torso, let us adjust the x,y,z of the camera to make it look like how we had on the physical Baxter.
+
+Note:  x coordinate with respect to Baxter is y coordinate in real world
+            y coordinate with respect to Baxter is x coordinate in our perception
+	1 unit in Baxter is equal to 1 cm in real world
+
+Terminal Window 2 :  Re-execute the command with adjusted x,y,z values
+`$ rosrun tf static_transform_publisher 0.2 0 0.2 .1 0 0 0 /torso /camera_link 50`
 
  
 
