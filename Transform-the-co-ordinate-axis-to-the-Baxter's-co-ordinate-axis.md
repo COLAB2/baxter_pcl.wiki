@@ -75,7 +75,7 @@ Terminal Window 2 :  Re-execute the command with adjusted qx,qy,qz values
 
 `$ rosrun tf static_transform_publisher 0.2 0 0.2 0 0.580 0 0 /torso /camera_link 50`
 
-      ![table at zero degrees to baxter](https://github.com/mclumd/baxter_pcl/blob/master/images/pcl1.png)
+![table at zero degrees to baxter](https://github.com/mclumd/baxter_pcl/blob/master/images/pcl1.png)
 
 
 
