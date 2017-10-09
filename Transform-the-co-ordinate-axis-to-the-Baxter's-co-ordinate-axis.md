@@ -35,6 +35,13 @@ A GUI window appears as shown in the figure below
 
 ![Rviz GUI Window](https://github.com/mclumd/baxter_pcl/blob/master/images/gui.png)
 
+1. From the displays panel in the top left, in the global options change the fixed frame to “torso”
+2. click on add button and select the “RobotModel” option  from the selectable,
+3. similarly click on “TF” from the selectable
+4. Expand the TF from the display panel and deselect “show names” and “show Axes” options.
+
+![Transformation Image](https://github.com/mclumd/baxter_pcl/blob/master/images/transform.png)
+
 
  
 
