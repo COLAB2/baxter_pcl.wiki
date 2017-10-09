@@ -44,6 +44,7 @@ A GUI window appears as shown in the figure below
 
 The yellow line in the figure above represents the distance of the camera from Baxter's torso, let us adjust the x,y,z of the camera to make it look like how we had on the physical Baxter.
 
+
 Note:  x coordinate with respect to Baxter is y coordinate in real world
 
        y coordinate with respect to Baxter is x coordinate in our perception
