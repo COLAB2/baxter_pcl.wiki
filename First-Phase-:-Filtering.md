@@ -5,3 +5,9 @@ This can be done by modifying the values in the function "limit_points_to_table"
 ![Filtered image](https://github.com/mclumd/baxter_pcl/blob/master/images/filtering.png)
 
 Image towards the left represents the raw point cloud image while the image to the right represents the filtered point cloud image.
+
+→ Downgrade the point cloud
+
+Downsample the points of the point cloud, so the computation can be a lot quicker with the less number of the points.
+
+![downgrade points](https://github.com/mclumd/baxter_pcl/blob/master/images/downgrade.png)
