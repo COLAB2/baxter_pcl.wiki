@@ -1,4 +1,5 @@
 `$ rosrun tf static_transform_publisher <x> <y> <z> <qx> <qy> <qz> <qw> <parent frame> /camera_link 50`
+
       <x> – x distance of 3d camera from the <parent frame>
       <y> -  y distance of 3d camera from the <parent frame>
       <z>  - z distance of 3d camera from the <parent frame>
