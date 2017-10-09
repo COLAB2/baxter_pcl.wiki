@@ -60,8 +60,25 @@ You should adjust the values in such a way, that the camera in the simulator sho
 
 ![Simulated Baxter and Physical Baxter](https://github.com/mclumd/baxter_pcl/blob/master/images/transform1.png)
 
+# How to find qx,qy,qz?
 
+1. click on add button from the displays panel and select the Pointcloud2 option from the selectable
+2. Expand the Pointcloud2 selectable and select the topic “/camera/depth_registered/points”.
+
+When you completed these two steps, you should be looking at a point cloud from the 3d camera, like in the figure below
+
+![point cloud in simulator](https://github.com/mclumd/baxter_pcl/blob/master/images/pcl.png)
  
+adjust the qx, qy, qz in such a way that the table is at zero degrees from the Baxter's torso.
+
+Terminal Window 2 :  Re-execute the command with adjusted qx,qy,qz values
+
+`$ rosrun tf static_transform_publisher 0.2 0 0.2 0 0.580 0 0 /torso /camera_link 50`
+
+![table at zero degrees to baxter](https://github.com/mclumd/baxter_pcl/blob/master/images/pcl1.png)
+
+
+
 
 
 
