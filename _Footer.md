@@ -1,1 +1,0 @@
-[Introduction to the Method used for object detection](https://github.com/mclumd/baxter_pcl/wiki/Introduction)
